@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YourGuide.com - Connect with Local Experts for Your Perfect Trip</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>YourGuide.com</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#about" class="nav-link">About</a>
+                <button class="btn btn--outline nav-btn" id="loginBtn">Login</button>
+                <button class="btn btn--primary nav-btn" id="signupBtn">Sign Up</button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Connect with Local Experts for Your Perfect Trip</h1>
+            <p class="hero-description">Discover authentic experiences with verified local guides, drivers, and cultural experts. Your journey starts here.</p>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchLocation" placeholder="Enter destination..." class="search-input">
+                    <select id="searchCategory" class="search-select">
+                        <option value="">All Categories</option>
+                        <option value="tour-guides">Tour Guides</option>
+                        <option value="transportation">Transportation</option>
+                        <option value="translation">Translation</option>
+                        <option value="cultural">Cultural Experiences</option>
+                        <option value="photography">Photography</option>
+                        <option value="food">Food & Dining</option>
+                    </select>
+                    <button class="search-btn">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container">
+        <h2 class="section-title">Popular Service Categories</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <span class="category-icon">🗺️</span>
+                <h3>Tour Guides</h3>
+                <p>Local experts to show you hidden gems</p>
+            </div>
+            <div class="category-card">
+                <span class="category-icon">🚗</span>
+                <h3>Transportation</h3>
+                <p>Local drivers and transport services</p>
+            </div>
+            <div class="category-card">
+                <span class="category-icon">🗣️</span>
+                <h3>Translation</h3>
+                <p>Language assistance and interpretation</p>
+            </div>
+            <div class="category-card">
+                <span class="category-icon">🎭</span>
+                <h3>Cultural Experiences</h3>
+                <p>Authentic local cultural activities</p>
+            </div>
+            <div class="category-card">
+                <span class="category-icon">📸</span>
+                <h3>Photography</h3>
+                <p>Professional local photographers</p>
+            </div>
+            <div class="category-card">
+                <span class="category-icon">🍽️</span>
+                <h3>Food & Dining</h3>
+                <p>Local food tours and dining experiences</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container" id="how-it-works">
+        <h2 class="section-title">How It Works</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+                <span class="step-icon">🔍</span>
+                <h4>Search & Discover</h4>
+                <p>Browse local service providers by location, category, and reviews</p>
+            </div>
+            <div class="step-card">
+                <span class="step-icon">📅</span>
+                <h4>Book & Connect</h4>
+                <p>Choose your perfect local expert and book their services securely</p>
+            </div>
+            <div class="step-card">
+                <span class="step-icon">⭐</span>
+                <h4>Experience & Enjoy</h4>
+                <p>Enjoy authentic local experiences with verified professionals</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container" id="services">
+        <h2 class="section-title">Featured Local Providers</h2>
+        <div class="provider-grid">
+            <div class="provider-card">
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&h=200&q=80" alt="Ravi Kumar" class="provider-img">
+                <h4>Ravi Kumar</h4>
+                <p class="provider-service">Heritage Tour Guide</p>
+                <p class="provider-location">Delhi, India</p>
+                <div class="provider-rating">
+                    <span>★ 4.9</span>
+                    <span>(127 reviews)</span>
+                </div>
+                <p class="provider-price">₹1,500/day</p>
+                <button class="btn btn--primary">Book Now</button>
+            </div>
+            <div class="provider-card">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&h=200&q=80" alt="Priya Sharma" class="provider-img">
+                <h4>Priya Sharma</h4>
+                <p class="provider-service">Cultural Experience Host</p>
+                <p class="provider-location">Jaipur, India</p>
+                <div class="provider-rating">
+                    <span>★ 4.8</span>
+                    <span>(89 reviews)</span>
+                </div>
+                <p class="provider-price">₹2,000/day</p>
+                <button class="btn btn--primary">Book Now</button>
+            </div>
+            <div class="provider-card">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&h=200&q=80" alt="Amit Singh" class="provider-img">
+                <h4>Amit Singh</h4>
+                <p class="provider-service">Local Driver & Guide</p>
+                <p class="provider-location">Agra, India</p>
+                <div class="provider-rating">
+                    <span>★ 4.7</span>
+                    <span>(156 reviews)</span>
+                </div>
+                <p class="provider-price">₹1,800/day</p>
+                <button class="btn btn--primary">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container testimonials">
+        <h2 class="section-title">What Our Users Say</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Amazing experience! Ravi showed us places we would never have found on our own. Highly recommended!"</p>
+                <p class="testimonial-author">Sarah Johnson, USA</p>
+                <div class="testimonial-stars">★★★★★</div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Priya made our cultural experience unforgettable. Her knowledge of local traditions was incredible."</p>
+                <p class="testimonial-author">Mark Thompson, UK</p>
+                <div class="testimonial-stars">★★★★★</div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Safe, reliable, and knowledgeable. Amit made our trip to Agra perfect."</p>
+                <p class="testimonial-author">Lisa Chen, Australia</p>
+                <div class="testimonial-stars">★★★★★</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2 class="cta-title">Ready to Explore with a Local?</h2>
+        <p class="cta-text">Join thousands of travelers and local experts already enjoying authentic experiences.</p>
+        <div class="cta-buttons">
+            <button class="btn btn--primary btn--large">Find a Guide</button>
+            <button class="btn btn--outline btn--large">Become a Guide</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">YourGuide.com</div>
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">FAQs</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="footer-social">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            © 2025 YourGuide.com. All rights reserved.
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
